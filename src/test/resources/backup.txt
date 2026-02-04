@@ -1,0 +1,77 @@
+
+https://workspace.google.com/intl/en-US/gmail/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	public void practicename() 
+	{
+		
+
+//		    // 1️⃣ Click the dropdown button
+//		    WebElement dropdownBtn = driver.findElement(By.xpath("(//button[@type='button'])[10]"));
+//		    WaitUtils.javascriptexecutor(driver, dropdownBtn);
+//
+//		    // 2️⃣ Wait for options to appear
+//		    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+//		    wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.xpath("//*[@role='option']")));
+//
+//		    // 3️⃣ Locate the specific option dynamically
+//		    WebElement optionToSelect = wait.until(ExpectedConditions.elementToBeClickable(
+//		        By.xpath("//li[@role='option' and normalize-space(text())='" + choose + "']")
+//		    ));
+//
+//		    // 4️⃣ Click using JS (fallback) to avoid intercept issues
+//		    WaitUtils.javascriptexecutor(driver, optionToSelect);
+
+
+
+
+	public void serviceLocation() 
+	{
+		 Actions act = new Actions(driver);
+
+		WebElement loc=driver.findElement(By.xpath("//input[@name='hospital']"));
+	    WaitUtils.javascriptexecutor(driver, loc);
+		loc.sendKeys("Growth");
+		List<WebElement> opts = driver.findElements(By.xpath("//*[@role='option']"));
+		for (WebElement o : opts) {
+			System.out.println(o.getText());
+
+		}
+
+		String choose = "Growth University RL"; // pick one from printed list
+
+		for (WebElement opt : opts) {
+			if (opt.getText().trim().equals(choose)) {
+				WaitUtils.javascriptexecutor(driver, opt); // ✅ JS selects the printed value
+				System.out.println("🔥 Biller Selected → " + choose);
+				break;
+			}
+		}
+		act.sendKeys(Keys.ESCAPE).perform();
+		
+	}

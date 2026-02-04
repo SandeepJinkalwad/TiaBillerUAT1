@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="3" parallel="classes" name="Failed suite [MySuite]">
+  <test thread-count="3" parallel="classes" name="TestExecution(failed)">
+    <classes>
+      <class name="tests.CreateClaimTest">
+        <methods>
+          <include name="createclaimtest"/>
+        </methods>
+      </class> <!-- tests.CreateClaimTest -->
+      <class name="tests.PreBillingTest">
+        <methods>
+          <include name="prebillingtest"/>
+          <include name="setup"/>
+          <include name="tear"/>
+        </methods>
+      </class> <!-- tests.PreBillingTest -->
+    </classes>
+  </test> <!-- TestExecution(failed) -->
+</suite> <!-- Failed suite [MySuite] -->

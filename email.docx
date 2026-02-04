@@ -1,0 +1,9 @@
+Here is a clear and professional bug sentence you can use:
+Bug Description:
+The First Name and Last Name search functionality does not work when entered in lowercase letters.
+Alternative (more formal):
+Searching by First Name and Last Name using lowercase characters does not return results.
+The name search is case-sensitive and fails when lowercase input is used.
+Short Title (JIRA-style):
+First and Last Name search does not support lowercase input
+If you want, I can also format this with steps to reproduce, expected result, actual result, and severity.

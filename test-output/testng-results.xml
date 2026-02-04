@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T17:53:45 IST" name="Default suite" finished-at="2026-02-02T17:54:10 IST" duration-ms="25144">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T17:53:45 IST" name="Default test" finished-at="2026-02-02T17:54:10 IST" duration-ms="25144">
+      <class name="tests.EmailLogintestTestTest">
+        <test-method is-config="true" signature="cleanLogs()[pri:0, instance:tests.EmailLogintestTestTest@45c7e403]" started-at="2026-02-02T17:53:45 IST" name="cleanLogs" finished-at="2026-02-02T17:53:45 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanLogs -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.EmailLogintestTestTest@45c7e403]" started-at="2026-02-02T17:53:45 IST" name="setup" finished-at="2026-02-02T17:53:52 IST" duration-ms="6717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTestTestTest()[pri:0, instance:tests.EmailLogintestTestTest@45c7e403]" started-at="2026-02-02T17:53:52 IST" name="loginTestTestTest" finished-at="2026-02-02T17:54:10 IST" duration-ms="18370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTestTestTest -->
+      </class> <!-- tests.EmailLogintestTestTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
